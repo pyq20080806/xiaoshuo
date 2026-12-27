@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>某某 - 人物介绍</title>
+<link rel="stylesheet" href="../css/inexstyle.css?v=17">
+</head>
+<body class="book1">
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">木苏里小说网<span>MU SULI NOVELS</span></div>
+    <div class="top-right">
+      <form class="search-box" action="#" method="get">
+        <input type="text" name="search" placeholder="请输入搜索内容">
+        <button type="submit">搜索</button>
+      </form>
+      <a class="login-link" href="login.html">登录/注册</a>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="../index.html">首页</a></li>
+      <li class="active"><a href="book1.html">某某</a></li>
+      <li><a href="book2.html">全球高考</a></li>
+      <li><a href="book3.html">不见上仙三百年</a></li>
+      <li><a href="book4.html">判官</a></li>
+      <li><a href="book5.html">逃离玫瑰岛</a></li>
+      <li><a href="book6.html">铜钱龛世</a></li>
+      <li><a href="book7.html">一级律师</a></li>
+      <li><a href="book8.html">黑天</a></li>
+      <li><a href="rank.html">榜单</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="detail-banner">
+  <div class="title-card">
+    <h1>《某某》人物介绍</h1>
+    <a href="../index.html">返回首页</a>
+  </div>
+</div>
+
+<div class="section wrap person-sec tion">
+  <div class="person-layout">
+    <div class="person-photo"><img src="../assets/images/江.jpg" alt="某某"></div>
+    <div class="person-info">
+      <h3>人物简介</h3>
+      <div class="person-slot">
+        <p>&emsp;&emsp;江添：附中的学霸，成绩常年稳居前列，擅长竞赛。外表清冷寡言，看着不好接近，内心细腻温柔。童年缺少陪伴，习惯独自消化心事，不擅长表达情绪。他和盛望在同一屋檐下相伴，在分开的漫长岁月里一直没有放下对方，重逢之后，慢慢鼓起勇气，直面心底的牵挂。</p>
+        <p>&emsp;&emsp;盛望：聪明灵动，开朗耀眼，像热烈的小太阳。他心思敏感，习惯用轻松的外表掩盖内心的不安。因为父亲重组家庭，他转学到附中，和江添成为同桌。前期带着一点少年的傲气，和江添慢慢熟悉、彼此依靠。分开的几年里他收敛锋芒，安静成长，再次相遇时，终于能够坦然面对这份长久的羁绊。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">Copyright © 木苏里小说网 All Rights Reserved　联系方式:188*********</div>
+
+
+<script>
+/* 搜索：输入书名关键字，匹配到就跳到对应小说详情页 */
+(function () {
+  var form = document.querySelector('.search-box');
+  var input = form ? form.querySelector('input[name="search"]') : null;
+  if (!form || !input) return;
+  var books = [
+    { name: '某某', url: 'book1.html' },
+    { name: '全球高考', url: 'book2.html' },
+    { name: '不见上仙三百年', url: 'book3.html' },
+    { name: '判官', url: 'book4.html' },
+    { name: '逃离玫瑰岛', url: 'book5.html' },
+    { name: '铜钱龛世', url: 'book6.html' },
+    { name: '一级律师', url: 'book7.html' },
+    { name: '黑天', url: 'book8.html' }
+  ];
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = input.value.trim().toLowerCase();
+    if (!q) { alert('请输入搜索内容'); return; }
+    for (var i = 0; i < books.length; i++) {
+      var n = books[i].name.toLowerCase();
+      if (n.indexOf(q) !== -1 || q.indexOf(n) !== -1) {
+        window.location.href = books[i].url;
+        return;
+      }
+    }
+    alert('未找到相关小说，换个书名试试');
+  });
+})();
+</script>
+</body>
+</html>

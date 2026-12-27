@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登录</title>
+<link rel="stylesheet" href="../css/inexstyle.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">木苏里小说网<span>MU SULI NOVELS</span></div>
+    <div class="top-right"><a class="login-link" href="../index.html">返回首页</a></div>
+  </div>
+</div>
+
+<div class="form-card">
+  <h2>用户登录</h2>
+  <form onsubmit="doLogin(event)">
+    <label>昵称：<input type="text" name="nickname" placeholder="请输入昵称（字母数字不超过8位）" size="20"></label>
+    <label>密码：<input type="password" name="password" placeholder="请输入密码"></label>
+    <div class="buttons">
+      <button type="submit">登录</button>
+      <button type="reset" class="reset">重置</button>
+    </div>
+  </form>
+  <div class="link">还没有账号？<a href="register.html">立即注册</a></div>
+</div>
+
+<div class="back-home"><a href="../index.html">← 返回首页</a></div>
+<div class="footer">Copyright © 木苏里小说网 All Rights Reserved</div>
+
+<script>
+function doLogin(e) {
+  e.preventDefault();
+  alert('登录成功（演示效果），即将返回首页');
+  window.location.href = '../index.html';
+}
+</script>
+</body>
+</html>

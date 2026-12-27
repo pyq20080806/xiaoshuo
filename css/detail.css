@@ -1,0 +1,81 @@
+/* ===== 小说站 通用样式（浅绿色系） ===== */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Microsoft YaHei","PingFang SC",sans-serif; background:#f0f7f2; color:#3a4a3e; line-height:1.8; font-size:14px; }
+img { display:block; max-width:100%; }
+a { text-decoration:none; color:inherit; }
+.wrap { width:1000px; margin:0 auto; }
+
+/* 顶部栏 */
+.topbar { background:#fff; border-bottom:1px solid #dcebdf; }
+.topbar .wrap { display:flex; justify-content:space-between; align-items:center; padding:12px 0; }
+.logo { color:#5e8f6a; font-size:26px; font-weight:bold; letter-spacing:2px; }
+.logo span { display:block; font-size:11px; color:#9bbfa3; letter-spacing:4px; font-weight:normal; }
+.top-right { display:flex; align-items:center; gap:16px; }
+.search-box { display:flex; }
+.search-box input { border:1px solid #cfe0d2; border-radius:4px 0 0 4px; padding:6px 10px; width:170px; font-size:13px; outline:none; background:#fafdfb; }
+.search-box button { border:none; background:#8fb99a; color:#fff; padding:0 16px; border-radius:0 4px 4px 0; cursor:pointer; }
+.search-box button:hover { background:#6a9876; }
+.login-link { color:#5e8f6a; font-size:14px; white-space:nowrap; }
+.login-link:hover { text-decoration:underline; }
+
+/* 导航 */
+.nav { background:#dceee0; }
+.nav ul { display:flex; list-style:none; justify-content:center; flex-wrap:wrap; }
+.nav li a { display:block; padding:12px 15px; color:#4a6b52; font-size:14px; transition:.2s; }
+.nav li a:hover, .nav li.active a { background:#8fb99a; color:#fff; }
+
+/* 区块标题 */
+.section { padding:26px 0; }
+.section-title { text-align:center; color:#5e8f6a; font-size:19px; letter-spacing:2px; margin-bottom:20px; }
+.section-title::after { content:""; display:block; width:56px; height:2px; background:#a8cbb0; margin:8px auto 0; }
+
+/* 详情横幅 */
+.detail-banner { background:#dceee0; text-align:center; padding:18px 0; }
+.detail-banner h1 { color:#5e8f6a; font-size:24px; letter-spacing:2px; }
+.detail-banner a { color:#4a6b52; font-size:13px; }
+
+/* 介绍 / 内容 */
+.intro-box { display:flex; gap:24px; align-items:flex-start; }
+.intro-cover { width:200px; flex-shrink:0; border-radius:8px; overflow:hidden; box-shadow:0 4px 16px rgba(46,92,58,.15); }
+.intro-text { flex:1; background:#fff; border:1px solid #dcebdf; border-radius:8px; padding:18px 22px; }
+.intro-text h4 { color:#6a9876; margin-bottom:8px; font-size:16px; }
+.gallery { display:flex; gap:16px; margin-bottom:18px; }
+.gallery img { flex:1; height:170px; object-fit:cover; border-radius:8px; }
+.content-layout { display:flex; gap:20px; }
+.content-text { flex:1; background:#fff; border:1px solid #dcebdf; border-radius:8px; padding:18px 22px; }
+.content-side { width:220px; flex-shrink:0; }
+.content-side img { width:100%; height:100%; object-fit:cover; border-radius:8px; }
+
+/* 评论区 */
+.comment-area { background:#fff; border:1px solid #dcebdf; border-radius:8px; padding:18px 22px; }
+.comment-area textarea { width:100%; border:1px solid #cfe0d2; border-radius:6px; padding:10px; resize:vertical; font-family:inherit; font-size:14px; outline:none; }
+.comment-area .btn { margin-top:10px; background:#8fb99a; color:#fff; border:none; border-radius:4px; padding:8px 20px; cursor:pointer; }
+.comment-area .btn:hover { background:#6a9876; }
+.comment-area table { width:100%; border-collapse:collapse; margin-top:16px; }
+.comment-area caption { color:#6a9876; padding-bottom:8px; }
+.comment-area th, .comment-area td { border:1px solid #dcebdf; padding:8px 10px; text-align:left; }
+.comment-area th { background:#e6f2e9; color:#4a6b52; }
+
+/* 操作按钮 */
+.action-bar { text-align:center; padding:10px 0 26px; }
+.action-bar button { background:#fff; border:1px solid #8fb99a; color:#5e8f6a; border-radius:6px; padding:8px 26px; margin:0 8px; font-size:15px; cursor:pointer; transition:.2s; }
+.action-bar button:hover, .action-bar button.on { background:#8fb99a; color:#fff; }
+
+/* 表单卡片 */
+.form-card { max-width:480px; margin:30px auto; background:#fff; border:1px solid #dcebdf; border-radius:10px; padding:28px 34px; box-shadow:0 6px 20px rgba(46,92,58,.08); }
+.form-card h2 { text-align:center; color:#5e8f6a; margin-bottom:18px; }
+.form-card label { display:block; margin:12px 0; color:#4a6b52; }
+.form-card input[type=text], .form-card input[type=password], .form-card input[type=date], .form-card select { width:100%; padding:8px 10px; border:1px solid #cfe0d2; border-radius:5px; margin-top:4px; font-family:inherit; font-size:14px; outline:none; background:#fafdfb; }
+.form-card .radio-group label, .form-card .check-group label { display:inline-block; margin:4px 12px 4px 0; font-size:13px; }
+.form-card .buttons { text-align:center; margin-top:20px; }
+.form-card .buttons button { background:#8fb99a; color:#fff; border:none; border-radius:5px; padding:9px 26px; margin:0 6px; font-size:15px; cursor:pointer; }
+.form-card .buttons button.reset { background:#b9d6c0; }
+.form-card .buttons button:hover { opacity:.9; }
+.form-card .link { text-align:center; margin-top:14px; font-size:13px; }
+.form-card .link a { color:#5e8f6a; }
+.form-card .link a:hover { text-decoration:underline; }
+.back-home { text-align:center; margin:16px 0; font-size:13px; }
+.back-home a { color:#5e8f6a; }
+
+/* 页脚 */
+.footer { background:#8fb99a; color:#fff; text-align:center; padding:18px 0; font-size:13px; letter-spacing:1px; margin-top:20px; }

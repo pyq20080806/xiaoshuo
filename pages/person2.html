@@ -1,0 +1,97 @@
+file:///d%3A/wed2/pages/person2.html {"mtime":1797929023760,"ctime":1797860476310,"size":3202,"etag":"3h6i58icd3a9","orphaned":false,"typeId":""}
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球高考 - 人物介绍</title>
+<link rel="stylesheet" href="../css/inexstyle.css?v=17">
+</head>
+<body class="book2">
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">木苏里小说网<span>MU SULI NOVELS</span></div>
+    <div class="top-right">
+      <form class="search-box" action="#" method="get">
+        <input type="text" name="search" placeholder="请输入搜索内容">
+        <button type="submit">搜索</button>
+      </form>
+      <a class="login-link" href="login.html">登录/注册</a>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="book1.html">某某</a></li>
+      <li class="active"><a href="book2.html">全球高考</a></li>
+      <li><a href="book3.html">不见上仙三百年</a></li>
+      <li><a href="book4.html">判官</a></li>
+      <li><a href="book5.html">逃离玫瑰岛</a></li>
+      <li><a href="book6.html">铜钱龛世</a></li>
+      <li><a href="book7.html">一级律师</a></li>
+      <li><a href="book8.html">黑天</a></li>
+      <li><a href="rank.html">榜单</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="detail-banner">
+  <div class="title-card">
+    <h1>《全球高考》人物介绍</h1>
+    <a href="../index.html">返回首页</a>
+  </div>
+</div>
+
+<div class="section wrap person-section">
+  <div class="person-layout">
+    <div class="person-photo"><img src="../assets/images/球.jpg" alt="全球高考"></div>
+    <div class="person-info">
+      <h3>人物简介</h3>
+      <div class="person-slot">
+        <p>&emsp;&emsp;秦究，前考生/监考官，失忆后重考，桀骜强大，擅长布局，代号“001”；气质随性张扬，带着几分桀骜，看似漫不经心，实则果敢强大，敢冒险也敢打破规则。他和游惑在系统中两度相知，两次被清除记忆，却总是会再次被对方吸引。他是游惑最可靠的同伴，和游惑并肩闯过无数考场，一起对抗系统，奔赴属于他们的人间。</p>
+        <p>&emsp;&emsp;游惑，顶级监考官“A”，冷漠寡言，武力智商双绝，曾因违规被清除记忆；外表清冷寡言，看着疏离淡漠，心思敏锐，观察力极强。他自小有着特殊的经历，背负着和系统相关的秘密，内心柔软，有自己坚守的底线。他和秦究在系统里几番相遇、又数次被抹去记忆，在一次次凶险的考试中，慢慢找回被封存的心意，一同谋划摧毁系统。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">Copyright © 木苏里小说网 All Rights Reserved　联系方式:188*********</div>
+
+
+<script>
+/* 搜索：输入书名关键字，匹配到就跳到对应小说详情页 */
+(function () {
+  var form = document.querySelector('.search-box');
+  var input = form ? form.querySelector('input[name="search"]') : null;
+  if (!form || !input) return;
+  var books = [
+    { name: '某某', url: 'book1.html' },
+    { name: '全球高考', url: 'book2.html' },
+    { name: '不见上仙三百年', url: 'book3.html' },
+    { name: '判官', url: 'book4.html' },
+    { name: '逃离玫瑰岛', url: 'book5.html' },
+    { name: '铜钱龛世', url: 'book6.html' },
+    { name: '一级律师', url: 'book7.html' },
+    { name: '黑天', url: 'book8.html' }
+  ];
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = input.value.trim().toLowerCase();
+    if (!q) { alert('请输入搜索内容'); return; }
+    for (var i = 0; i < books.length; i++) {
+      var n = books[i].name.toLowerCase();
+      if (n.indexOf(q) !== -1 || q.indexOf(n) !== -1) {
+        window.location.href = books[i].url;
+        return;
+      }
+    }
+    alert('未找到相关小说，换个书名试试');
+  });
+})();
+</script>
+</body>
+</html>

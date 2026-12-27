@@ -1,0 +1,97 @@
+file:///d%3A/wed2/pages/person4.html {"mtime":1798215689134,"ctime":1797860476324,"size":3401,"etag":"3h734hera3gm","orphaned":false,"typeId":""}
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>判官 - 人物介绍</title>
+<link rel="stylesheet" href="../css/inexstyle.css?v=17">
+</head>
+<body class="book4">
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">木苏里小说网<span>MU SULI NOVELS</span></div>
+    <div class="top-right">
+      <form class="search-box" action="#" method="get">
+        <input type="text" name="search" placeholder="请输入搜索内容">
+        <button type="submit">搜索</button>
+      </form>
+      <a class="login-link" href="login.html">登录/注册</a>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="book1.html">某某</a></li>
+      <li><a href="book2.html">全球高考</a></li>
+      <li><a href="book3.html">不见上仙三百年</a></li>
+      <li class="active"><a href="book4.html">判官</a></li>
+      <li><a href="book5.html">逃离玫瑰岛</a></li>
+      <li><a href="book6.html">铜钱龛世</a></li>
+      <li><a href="book7.html">一级律师</a></li>
+      <li><a href="book8.html">黑天</a></li>
+      <li><a href="rank.html">榜单</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="detail-banner">
+  <div class="title-card">
+    <h1>《判官》人物介绍</h1>
+    <a href="../index.html">返回首页</a>
+  </div>
+</div>
+
+<div class="section wrap person-section">
+  <div class="person-layout">
+    <div class="person-photo"><img src="../assets/images/官.jpg" alt="判官"></div>
+    <div class="person-info">
+      <h3>人物简介</h3>
+      <div class="person-slot">
+        <p>&emsp;&emsp;尘不到（谢问）：初代判官，清冷强大，“解笼”（化解执念）的开创者，活了千年，是闻时的师父，背负古老秘密，温柔又疏离。可宿命的枷锁横在面前，他只能克制这份感情。千年之后化身谢问来到闻时身边，陪着他一起解笼，跨越漫长岁月，终于和闻时相守。</p>
+        <p>&emsp;&emsp;闻时：现任判官，外冷内热，曾是尘不到的弟子，因过往创伤封闭内心，与师父重逢后共解“执念笼”，解开自身与他人的遗憾。千年之后化身谢问来到闻时身边，陪着他一起解笼，跨越漫长岁月，终于和闻时相守。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">Copyright © 木苏里小说网 All Rights Reserved　联系方式:188*********</div>
+
+
+<script>
+/* 搜索：输入书名关键字，匹配到就跳到对应小说详情页 */
+(function () {
+  var form = document.querySelector('.search-box');
+  var input = form ? form.querySelector('input[name="search"]') : null;
+  if (!form || !input) return;
+  var books = [
+    { name: '某某', url: 'book1.html' },
+    { name: '全球高考', url: 'book2.html' },
+    { name: '不见上仙三百年', url: 'book3.html' },
+    { name: '判官', url: 'book4.html' },
+    { name: '逃离玫瑰岛', url: 'book5.html' },
+    { name: '铜钱龛世', url: 'book6.html' },
+    { name: '一级律师', url: 'book7.html' },
+    { name: '黑天', url: 'book8.html' }
+  ];
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = input.value.trim().toLowerCase();
+    if (!q) { alert('请输入搜索内容'); return; }
+    for (var i = 0; i < books.length; i++) {
+      var n = books[i].name.toLowerCase();
+      if (n.indexOf(q) !== -1 || q.indexOf(n) !== -1) {
+        window.location.href = books[i].url;
+        return;
+      }
+    }
+    alert('未找到相关小说，换个书名试试');
+  });
+})();
+</script>
+</body>
+</html>

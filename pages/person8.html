@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>黑天 - 人物介绍</title>
+<link rel="stylesheet" href="../css/inexstyle.css?v=17">
+</head>
+<body class="book8">
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">木苏里小说网<span>MU SULI NOVELS</span></div>
+    <div class="top-right">
+      <form class="search-box" action="#" method="get">
+        <input type="text" name="search" placeholder="请输入搜索内容">
+        <button type="submit">搜索</button>
+      </form>
+      <a class="login-link" href="login.html">登录/注册</a>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="../index.html">首页</a></li>
+      <li><a href="book1.html">某某</a></li>
+      <li><a href="book2.html">全球高考</a></li>
+      <li><a href="book3.html">不见上仙三百年</a></li>
+      <li><a href="book4.html">判官</a></li>
+      <li><a href="book5.html">逃离玫瑰岛</a></li>
+      <li><a href="book6.html">铜钱龛世</a></li>
+      <li><a href="book7.html">一级律师</a></li>
+      <li class="active"><a href="book8.html">黑天</a></li>
+      <li><a href="rank.html">榜单</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="detail-banner">
+  <div class="title-card">
+    <h1>《黑天》人物介绍</h1>
+    <a href="../index.html">返回首页</a>
+  </div>
+</div>
+
+<div class="section wrap person-section">
+  <div class="person-layout">
+    <div class="person-photo"><img src="../assets/images/天.jpg" alt="黑天"></div>
+    <div class="person-info">
+      <h3>人物简介</h3>
+      <div class="person-slot">
+        <p>&emsp;&emsp;楚斯：安全大厦执行长官，高智高冷的“斯文败类”，着正装、气场疏离，实则战力顶尖，原则感极强。与萨厄·杨是宿敌+爱人，曾因萨厄受伤主动收押他，星球爆炸后联手查真相，隐忍深情，是团队定海神针。</p>
+        <p>&emsp;&emsp;萨厄·杨：顶尖特工+时间囚徒，“亡命狂徒”，因“时间回溯”实验体身份靠药剂维生，张扬危险又纯粹。15岁与楚斯相遇，16岁被通缉17年，越狱后重逢，唯一软肋是楚斯，为其可反复濒死。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">Copyright © 木苏里小说网 All Rights Reserved　联系方式:188*********</div>
+
+
+<script>
+/* 搜索：输入书名关键字，匹配到就跳到对应小说详情页 */
+(function () {
+  var form = document.querySelector('.search-box');
+  var input = form ? form.querySelector('input[name="search"]') : null;
+  if (!form || !input) return;
+  var books = [
+    { name: '某某', url: 'book1.html' },
+    { name: '全球高考', url: 'book2.html' },
+    { name: '不见上仙三百年', url: 'book3.html' },
+    { name: '判官', url: 'book4.html' },
+    { name: '逃离玫瑰岛', url: 'book5.html' },
+    { name: '铜钱龛世', url: 'book6.html' },
+    { name: '一级律师', url: 'book7.html' },
+    { name: '黑天', url: 'book8.html' }
+  ];
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = input.value.trim().toLowerCase();
+    if (!q) { alert('请输入搜索内容'); return; }
+    for (var i = 0; i < books.length; i++) {
+      var n = books[i].name.toLowerCase();
+      if (n.indexOf(q) !== -1 || q.indexOf(n) !== -1) {
+        window.location.href = books[i].url;
+        return;
+      }
+    }
+    alert('未找到相关小说，换个书名试试');
+  });
+})();
+</script>
+</body>
+</html>

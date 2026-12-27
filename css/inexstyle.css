@@ -1,0 +1,303 @@
+/* ==========================================================
+   木苏里小说网 · 全站样式
+   浅绿背景 + 有质感的深色文字（非纯黑、非通篇绿）
+   ========================================================== */
+
+/* ---------- 基础 ---------- */
+* { margin:0; padding:0; box-sizing:border-box; }
+:root {
+  --accent: #b56930;   /* 强调色：暖棕 */
+  --ink:    #3c4240;   /* 正文色：深墨灰 */
+  --paper:  #ffffff;
+  --line:   #d8e4da;
+}
+body {
+  font-family:"Microsoft YaHei","PingFang SC",sans-serif;
+  background:#eef4ef;
+  color:var(--ink);
+  line-height:1.8;
+  font-size:14px;
+}
+img { display:block; max-width:100%; }
+a { text-decoration:none; color:inherit; }
+.wrap { width:1000px; margin:0 auto; }
+
+/* ---------- 顶部栏 ---------- */
+.topbar { background:#fff; border-bottom:1px solid var(--line); }
+.topbar .wrap { display:flex; justify-content:space-between; align-items:center; padding:12px 0; }
+.logo { color:var(--ink); font-size:25px; font-weight:700; letter-spacing:2px; }
+.logo span { display:block; font-size:10px; color:#9aa89e; letter-spacing:4px; font-weight:400; }
+.top-right { display:flex; align-items:center; gap:16px; }
+.search-box { display:flex; }
+.search-box input { border:1px solid var(--line); border-radius:4px 0 0 4px; padding:6px 10px; width:170px; font-size:13px; outline:none; background:#fafdfb; }
+.search-box button { border:none; background:var(--accent); color:#fff; padding:0 16px; border-radius:0 4px 4px 0; cursor:pointer; transition:filter .2s; }
+.search-box button:hover { filter:brightness(.92); }
+.login-link { color:var(--accent); font-size:14px; white-space:nowrap; }
+.login-link:hover { text-decoration:underline; }
+
+/* ---------- 导航 ---------- */
+.nav { background:#e3eee5; }
+.nav ul { display:flex; list-style:none; justify-content:center; flex-wrap:wrap; }
+.nav li a { display:block; padding:12px 15px; color:var(--ink); font-size:14px; transition:.2s; }
+.nav li a:hover, .nav li.active a { background:var(--accent); color:#fff; }
+
+/* ---------- 区块标题 ---------- */
+.section { padding:26px 0; }
+.section-title { text-align:center; color:var(--ink); font-size:19px; letter-spacing:2px; margin-bottom:20px; }
+.section-title::after { content:""; display:block; width:56px; height:2px; background:var(--accent); margin:8px auto 0; }
+
+/* ---------- 书籍名横幅：通栏细长条（浅绿底 + 主题色字） ---------- */
+.detail-banner { padding:10px 0; background:#dceee0; }
+.title-card { max-width:none; background:transparent; border:none; border-radius:0; box-shadow:none; padding:0; text-align:center; }
+.title-card h1 { color:var(--accent); font-size:21px; letter-spacing:2px; }
+.title-card a { display:inline-block; margin-top:2px; color:var(--ink); font-size:12px; opacity:.75; }
+.title-card a:hover { text-decoration:underline; opacity:1; }
+
+/* ---------- 介绍 / 内容 ---------- */
+.intro-box { display:flex; gap:24px; align-items:flex-start; }
+.intro-cover { width:200px; flex-shrink:0; border-radius:10px; overflow:hidden; box-shadow:0 10px 26px rgba(40,60,45,.18); }
+.intro-text { flex:1; background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 24px; box-shadow:0 4px 14px rgba(40,60,45,.06); }
+.intro-text h4 { color:var(--accent); margin-bottom:8px; font-size:16px; }
+.gallery { display:flex; gap:16px; margin-bottom:18px; }
+.gallery img { flex:1; height:180px; object-fit:cover; border-radius:10px; box-shadow:0 6px 18px rgba(40,60,45,.14); }
+.content-layout { display:flex; gap:20px; }
+.content-text { flex:1; background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 24px; box-shadow:0 4px 14px rgba(40,60,45,.06); }
+.content-side { width:220px; flex-shrink:0; }
+.content-side img { width:100%; height:100%; object-fit:cover; border-radius:10px; box-shadow:0 6px 18px rgba(40,60,45,.14); }
+
+/* ---------- 评论区 + 榜单 组合区 ---------- */
+.rank-section { padding:22px 0 12px; }
+.rank-layout { display:flex; gap:26px; align-items:flex-start; }
+.comment-col { width:320px; flex-shrink:0; margin-top:34px; }
+.comment-col .section-title { font-size:16px; margin-bottom:12px; }
+.comment-col .section-title::after { margin-top:6px; }
+.comment-area { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; box-shadow:0 4px 14px rgba(40,60,45,.06); }
+.comment-area textarea { width:100%; border:1px solid var(--line); border-radius:6px; padding:8px; resize:vertical; font-family:inherit; font-size:13px; outline:none; }
+.comment-area .btn { margin-top:8px; background:var(--accent); color:#fff; border:none; border-radius:4px; padding:6px 16px; font-size:13px; cursor:pointer; }
+.comment-area .btn:hover { filter:brightness(.92); }
+.comment-area table { width:100%; border-collapse:collapse; margin-top:12px; font-size:12px; }
+.comment-area th, .comment-area td { border:1px solid var(--line); padding:5px 7px; text-align:left; }
+.comment-area th { background:#eef4ef; color:var(--ink); }
+
+/* 榜单右栏 */
+.board-col { flex:1; }
+.board { background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 4px 14px rgba(40,60,45,.07); }
+.reward-board { padding:18px 20px; margin-bottom:18px; }
+.board-eyebrow { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:1px; }
+.board-title { color:var(--ink); font-size:22px; margin:2px 0 0; }
+.board-sub { color:#9aa89e; font-size:12px; margin-bottom:14px; }
+.reward-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.reward-item { display:flex; align-items:center; gap:8px; min-width:0; text-align:left; background:#fff; border:1px solid var(--line); border-radius:6px; padding:9px 12px; font-size:13px; color:var(--accent); cursor:pointer; box-shadow:0 2px 6px rgba(40,60,45,.05); transition:.18s; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.reward-item:hover { border-color:var(--accent); }
+.reward-item .tick { flex-shrink:0; width:17px; height:17px; border-radius:50%; background:var(--accent); color:#fff; font-size:11px; line-height:17px; text-align:center; }
+.reward-item.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+.reward-item.on .tick { background:#fff; color:var(--accent); }
+
+.board-pair { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.list-board { overflow:hidden; }
+.board-head { text-align:center; padding:12px; font-size:16px; font-weight:700; color:var(--ink); border-bottom:1px solid var(--line); }
+.board-head.blue { background:var(--accent); color:#fff; border-bottom-color:var(--accent); }
+.rank-list { list-style:none; padding:12px 18px 16px; }
+.rank-list li { position:relative; padding:7px 0 7px 26px; font-size:13px; color:#6b756d; border-bottom:1px solid #eef2ee; cursor:pointer; transition:.18s; }
+.rank-list li:last-child { border-bottom:none; }
+.rank-list li::before { content:counter(rank); counter-increment:rank; position:absolute; left:0; top:7px; font-weight:700; color:var(--accent); }
+.rank-list { counter-reset:rank; }
+.rank-list li:hover { color:var(--accent); }
+.list-board:last-child .rank-list li.fav { color:var(--accent); font-weight:700; }
+.list-board:last-child .rank-list li.fav::after { content:" ★"; color:var(--accent); }
+
+/* ---------- 操作按钮 ---------- */
+.action-bar { text-align:center; padding:10px 0 26px; }
+.action-bar button { background:#fff; border:1px solid var(--accent); color:var(--accent); border-radius:6px; padding:8px 26px; margin:0 8px; font-size:15px; cursor:pointer; transition:.2s; }
+.action-bar button:hover, .action-bar button.on { background:var(--accent); color:#fff; box-shadow:0 4px 12px rgba(0,0,0,.12); }
+
+/* ---------- 首页轮播 + 小说卡片 ---------- */
+.carousel-section { background:#e6f2e9; padding:26px 0 20px; overflow:hidden; }
+.carousel-hint { text-align:center; color:var(--ink); opacity:.7; font-size:13px; letter-spacing:2px; margin-bottom:16px; }
+.carousel { position:relative; height:360px; perspective:1200px; }
+.carousel-item { position:absolute; left:50%; top:50%; width:250px; height:320px; margin-left:-125px; margin-top:-160px; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 12px 30px rgba(40,60,45,.25); transition:transform .6s ease, opacity .6s ease; }
+.carousel-item img { width:100%; height:100%; object-fit:cover; }
+.cover-label { position:absolute; left:0; right:0; bottom:0; background:rgba(44,52,48,.78); color:#fff; font-size:14px; text-align:center; padding:6px 0; }
+.carousel-btn { position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; border:none; border-radius:50%; background:rgba(255,255,255,.9); color:var(--accent); font-size:26px; line-height:1; cursor:pointer; z-index:100; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+.carousel-btn:hover { background:#fff; }
+.carousel-btn.prev { left:24px; }
+.carousel-btn.next { right:24px; }
+.dots { text-align:center; margin-top:14px; }
+.dots span { display:inline-block; width:10px; height:10px; margin:0 5px; border-radius:50%; background:#b9d6c0; cursor:pointer; transition:.2s; }
+.dots span.active { background:var(--accent); transform:scale(1.3); }
+.novel-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.novel-card { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; text-align:center; transition:transform .25s, box-shadow .25s; }
+.novel-card:hover { transform:translateY(-6px); box-shadow:0 12px 26px rgba(40,60,45,.18); }
+.novel-card img { width:100%; height:210px; object-fit:cover; }
+.novel-card .name { padding:10px; color:var(--ink); font-size:15px; }
+
+/* ---------- 表单卡片 ---------- */
+.form-card { max-width:480px; margin:30px auto; background:#fff; border:1px solid var(--line); border-radius:12px; padding:28px 34px; box-shadow:0 10px 30px rgba(40,60,45,.12); }
+.form-card h2 { text-align:center; color:var(--ink); margin-bottom:18px; }
+.form-card label { display:block; margin:12px 0; color:var(--ink); }
+.form-card input[type=text], .form-card input[type=password], .form-card input[type=date], .form-card select { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:5px; margin-top:4px; font-family:inherit; font-size:14px; outline:none; background:#fafdfb; }
+.form-card .radio-group label, .form-card .check-group label { display:inline-block; margin:4px 12px 4px 0; font-size:13px; }
+.form-card .buttons { text-align:center; margin-top:20px; }
+.form-card .buttons button { background:var(--accent); color:#fff; border:none; border-radius:5px; padding:9px 26px; margin:0 6px; font-size:15px; cursor:pointer; transition:filter .2s; }
+.form-card .buttons button.reset { background:#9aa89e; }
+.form-card .buttons button:hover { filter:brightness(.92); }
+.form-card .link { text-align:center; margin-top:14px; font-size:13px; }
+.form-card .link a { color:var(--accent); }
+.form-card .link a:hover { text-decoration:underline; }
+.back-home { text-align:center; margin:16px 0; font-size:13px; }
+.back-home a { color:var(--accent); }
+
+/* ---------- 页脚 ---------- */
+.footer { background:#7eb192; color:#fff; text-align:center; padding:18px 0; font-size:13px; letter-spacing:1px; margin-top:20px; }
+
+/* ==========================================================
+   各分册：不同主题色 + 不同版式（避免千篇一律）
+   ========================================================== */
+
+/* 1 某某：暖橘 · 封面左 · 三图等分横排 · 侧图右（基础版） */
+body.book1 { --accent:#d25f38; --ink:#463a33; }
+
+/* 2 全球高考：钢蓝 · 封面右 · 三图中间大 · 侧图左 */
+body.book2 { --accent:#2e5d99; --ink:#2f3e4d; }
+body.book2 .intro-box { flex-direction:row-reverse; }
+body.book2 .gallery { align-items:center; }
+body.book2 .gallery img { flex:1; height:150px; }
+body.book2 .gallery img:nth-child(2) { flex:1.6; height:230px; }
+body.book2 .content-layout { flex-direction:row-reverse; }
+
+/* 3 不见上仙三百年：古铜 · 大封面左 · 三图横排（同 1/2/7/8）· 侧图右 */
+body.book3 { --accent:#a06d38; --ink:#403a33; }
+body.book3 .intro-cover { width:250px; }
+
+/* 4 判官：暗红 · 封面右 · 三图横排（同 1/2/7/8）· 侧图左 */
+body.book4 { --accent:#b34a4a; --ink:#48363a; }
+body.book4 .intro-box { flex-direction:row-reverse; }
+body.book4 .content-layout { flex-direction:row-reverse; }
+
+/* ---------- 书籍介绍区：背景图整框平铺 + 整个框左右交替摆放 ---------- */
+.intro-bg {
+  position:relative;
+  width:82%;
+  margin:22px 0;
+  padding:34px 30px 36px;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 10px 28px rgba(40,40,45,.20);
+}
+.intro-bg::before {
+  content:"";
+  position:absolute; inset:0;
+  background:rgba(255,252,250,.12);
+  z-index:0;
+}
+.intro-bg > * { position:relative; z-index:1; }
+.intro-bg .intro-cover { box-shadow:0 10px 26px rgba(40,40,45,.30); }
+/* 背景图 cover 铺满整框；整框奇数页靠右(margin-left:auto)、偶数页靠左(margin-right:auto) */
+body.book1 .intro-bg { margin-left:auto; background:url("../assets/images/某.jpg") center 30%/cover no-repeat; }
+body.book2 .intro-bg { margin-right:auto; background:url("../assets/images/全.jpg") center 30%/cover no-repeat; }
+body.book3 .intro-bg { margin-left:auto; background:url("../assets/images/不见.jpg") center 30%/cover no-repeat; }
+body.book4 .intro-bg { margin-right:auto; background:url("../assets/images/判.jpg") center 30%/cover no-repeat; }
+body.book5 .intro-bg { margin-left:auto; background:url("../assets/images/玫瑰.jpg") center 30%/cover no-repeat; }
+body.book6 .intro-bg { margin-right:auto; background:url("../assets/images/世.jpg") center 30%/cover no-repeat; }
+body.book7 .intro-bg { margin-left:auto; background:url("../assets/images/一.jpg") center 30%/cover no-repeat; }
+body.book8 .intro-bg { margin-right:auto; background:url("../assets/images/黑.jpg") center 30%/cover no-repeat; }
+
+/* 5 逃离玫瑰岛：深紫 · 三图横排（同 1/2/7/8）· 侧图右 */
+body.book5 { --accent:#854692; --ink:#3f3548; }
+
+/* 6 铜钱龛世：古金 · 封面右 · 三图横排（同 1/2/7/8）· 侧图左 */
+body.book6 { --accent:#ad8628; --ink:#453d30; }
+body.book6 .intro-box { flex-direction:row-reverse; }
+body.book6 .content-layout { flex-direction:row-reverse; }
+
+/* 7 一级律师：藏青 · 封面左 · 三图高低错落(中高) · 侧图右 */
+body.book7 { --accent:#27608d; --ink:#2d3b47; }
+body.book7 .gallery { align-items:flex-end; }
+body.book7 .gallery img:nth-child(1) { height:140px; }
+body.book7 .gallery img:nth-child(2) { height:225px; }
+body.book7 .gallery img:nth-child(3) { height:170px; }
+
+/* 8 黑天：靛蓝 · 封面右 · 三图中间窄两边宽 · 侧图左 */
+body.book8 { --accent:#3a5599; --ink:#2e3547; }
+body.book8 .intro-box { flex-direction:row-reverse; }
+body.book8 .gallery { align-items:center; }
+body.book8 .gallery img:nth-child(1) { flex:1.3; height:200px; }
+body.book8 .gallery img:nth-child(2) { flex:.7; height:120px; }
+body.book8 .gallery img:nth-child(3) { flex:1.3; height:200px; }
+body.book8 .content-layout { flex-direction:row-reverse; }
+
+/* ---------- 视频展示（某某详情页） ---------- */
+.video-section { text-align:center; }
+.video-box { display:inline-block; background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px; box-shadow:0 8px 26px rgba(40,60,45,.16); }
+.video-box video { display:block; width:640px; max-width:100%; height:auto; border-radius:8px; background:#000; }
+
+/* ---------- 某某详情页三张配图：上移裁切焦点，让人物头部露出 ---------- */
+body.book1 .gallery img:nth-child(1) { height:210px; object-position:center 15%; }
+body.book1 .gallery img:nth-child(2) { height:210px; object-position:center 32%; }
+body.book1 .gallery img:nth-child(3) { height:210px; object-position:center 32%; }
+
+/* ---------- 内容简介三图：指定图片上移裁切焦点，让人物头部/龙身露出 ---------- */
+/* 不见上仙三百年 第1张：两个人物头全露 */
+body.book3 .gallery img:nth-child(1) { object-position:center 3%; }
+/* 判官 第2张：人物头露出 */
+body.book4 .gallery img:nth-child(2) { object-position:center 5%; }
+/* 逃离玫瑰岛 第2、3张：人物头露出 */
+body.book5 .gallery img:nth-child(2) { object-position:center 3%; }
+body.book5 .gallery img:nth-child(3) { object-position:center 3%; }
+/* 铜钱龛世 第2张：龙的身体露出 */
+body.book6 .gallery img:nth-child(2) { object-position:center 3%; }
+/* 一级律师 第1张：人物头露出 */
+body.book7 .gallery img:nth-child(1) { object-position:center 3%; }
+/* 黑天 第1、3张：人物头露出 */
+body.book8 .gallery img:nth-child(1) { object-position:center 5%; }
+body.book8 .gallery img:nth-child(3) { object-position:center 5%; }
+
+/* ---------- 首页全部小说卡片：人物居中裁切 ---------- */
+/* 横版图基本居中；竖版图按人物位置上下微调 */
+.novel-card:nth-child(1) img { object-position:center 42%; } /* 江 某某 */
+.novel-card:nth-child(2) img { object-position:center 45%; } /* 球 全球高考 */
+.novel-card:nth-child(3) img { object-position:center 38%; } /* 三 不见上仙三百年 */
+.novel-card:nth-child(4) img { object-position:center 32%; } /* 官 判官 */
+.novel-card:nth-child(5) img { object-position:center 48%; } /* 逃 逃离玫瑰岛 */
+.novel-card:nth-child(6) img { object-position:center 34%; } /* 铜 铜钱龛世 */
+.novel-card:nth-child(7) img { object-position:center 42%; } /* 师 一级律师 */
+.novel-card:nth-child(8) img { object-position:center 32%; } /* 天 黑天 */
+
+/* ---------- 首页「人物简介」标题优化 ---------- */
+.character-title { text-align:center; margin-bottom:28px; }
+.character-title .ct-en {
+  display:block; font-size:11px; letter-spacing:5px; color:#a9bdae;
+  font-weight:600; margin-bottom:8px;
+}
+.character-title h2 {
+  font-family:"STKaiti","KaiTi","楷体","SimSun",serif;
+  font-size:27px; letter-spacing:10px; color:var(--accent); font-weight:400;
+  text-shadow:0 2px 8px rgba(181,105,48,.12);
+}
+.character-title .ct-line {
+  display:flex; align-items:center; justify-content:center; gap:10px; margin-top:10px;
+}
+.character-title .ct-line i { display:block; width:46px; height:1px; background:linear-gradient(90deg,transparent,#c9a483); }
+.character-title .ct-line i:last-child { background:linear-gradient(90deg,#c9a483,transparent); }
+.character-title .ct-line b { color:var(--accent); font-size:12px; font-weight:normal; }
+
+/* ---------- 人物介绍页（样例 person1） ---------- */
+.person-layout { display:flex; gap:26px; align-items:flex-start; background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:24px; box-shadow:0 8px 24px rgba(40,60,45,.10); }
+.person-photo { width:300px; flex-shrink:0; border-radius:10px; overflow:hidden; box-shadow:0 6px 18px rgba(40,60,45,.18); }
+.person-photo img { width:100%; display:block; }
+.person-info { flex:1; min-width:0; }
+.person-info h3 { font-family:"STKaiti","KaiTi","楷体",serif; font-size:22px; letter-spacing:4px; color:var(--accent); margin-bottom:14px; }
+.person-slot { border:1px dashed #cfe0d2; border-radius:8px; padding:18px 20px; min-height:220px; color:#9aab9d; line-height:2; background:#fafdfb; }
+
+/* ---------- 榜单页背景：古风窗景 ---------- */
+/* 榜单页：图片铺满整个榜单区（标题+榜单框），顶栏/横幅/绿色页脚都不动 */
+body.rank-page .rank-bg {
+  background:url("../assets/images/单.jpg") center center/cover no-repeat;
+}
+body.rank-page .rank-bg .section { position:relative; z-index:1; }
+
+/*-------------榜单字体---------*/
+.rank-list li{
+  font-size:16px;
+  color:#2d3b47;
+}

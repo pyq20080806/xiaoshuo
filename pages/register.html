@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>注册</title>
+<link rel="stylesheet" href="../css/inexstyle.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">木苏里小说网<span>MU SULI NOVELS</span></div>
+    <div class="top-right"><a class="login-link" href="../index.html">返回首页</a></div>
+  </div>
+</div>
+
+<div class="form-card">
+  <h2>用户注册</h2>
+  <form onsubmit="doRegister(event)">
+    <label>昵称：<input type="text" name="nickname" placeholder="请输入昵称"></label>
+    <label>密码：<input type="password" name="password" placeholder="请输入密码"></label>
+    <label>再次确认密码：<input type="password" name="password2" placeholder="请再次输入密码"></label>
+    <label>性别：
+      <span class="radio-group">
+        <label><input type="radio" name="gender" value="male"> 男</label>
+        <label><input type="radio" name="gender" value="female"> 女</label>
+      </span>
+    </label>
+    <label>偏好（喜欢的小说）：
+      <span class="check-group">
+        <label><input type="checkbox" name="like" value="某某"> 某某</label>
+        <label><input type="checkbox" name="like" value="全球高考"> 全球高考</label>
+        <label><input type="checkbox" name="like" value="不见上仙三百年"> 不见上仙三百年</label>
+        <label><input type="checkbox" name="like" value="判官"> 判官</label>
+        <label><input type="checkbox" name="like" value="逃离玫瑰岛"> 逃离玫瑰岛</label>
+        <label><input type="checkbox" name="like" value="铜钱龛世"> 铜钱龛世</label>
+        <label><input type="checkbox" name="like" value="一级律师"> 一级律师</label>
+        <label><input type="checkbox" name="like" value="黑天"> 黑天</label>
+      </span>
+    </label>
+    <label>生日：<input type="date" name="birthday"></label>
+    <label>上传头像：<input type="file" name="avatar" accept="image/*"></label>
+    <label>学龄段：
+      <select name="stage">
+        <option>中小学生</option>
+        <option selected>大学生</option>
+        <option>已工作</option>
+      </select>
+    </label>
+    <div class="buttons">
+      <button type="submit">注册</button>
+      <button type="reset" class="reset">重置</button>
+    </div>
+  </form>
+  <div class="link">已有账号？<a href="login.html">去登录</a></div>
+</div>
+
+<div class="back-home"><a href="../index.html">← 返回首页</a></div>
+<div class="footer">Copyright © 木苏里小说网 All Rights Reserved</div>
+
+<script>
+function doRegister(e) {
+  e.preventDefault();
+  alert('注册成功（演示效果），请登录');
+  window.location.href = 'login.html';
+}
+</script>
+</body>
+</html>
